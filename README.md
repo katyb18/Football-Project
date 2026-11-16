@@ -1,6 +1,6 @@
 # NFL Analytics | R | Classification | Sports Data Science
 
-##nProject Overview
+## Project Overview
 
 What characteristics distinguish a successful offensive drive from an unsuccessful one in the NFL?
 
