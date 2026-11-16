@@ -8,9 +8,9 @@ This project explores how offensive performance, efficiency, and game conditions
 
 Individual plays were aggregated into drive-level observations, allowing for the examination of factors such as passing and rushing attempts, first downs, yards per play, turnovers, and quarterback pressure.
 
-Objective: Classify completed offensive drives as scoring (touchdown or field goal) or non-scoring, and identify the features most influential in distinguishing the two outcomes.
+**Objective:** Classify completed offensive drives as scoring (touchdown or field goal) or non-scoring, and identify the features most influential in distinguishing the two outcomes.
 
-Data
+### Data
 
 Source: nflfastR — NFL play-by-play data
 
